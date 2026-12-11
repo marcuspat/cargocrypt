@@ -60,7 +60,7 @@ crossterm = "0.29"
 ratatui = "0.30"
 
 # File system operations
-walkdir = "2.4"
+walkdir = "3.0"
 ignore = "0.4"  # Respect .gitignore like ripgrep
 
 # Secret detection
